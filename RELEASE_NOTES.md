@@ -2,6 +2,10 @@
 
 ---
 
+## v2.0.44 - 2026-12-01
+
+- Added: the printed recovery sheet has a second page that explains how to read a backup without the app: the algorithms used, how the keys come from the recovery string, how each stored object is laid out, and how to decrypt it step by step. If the app is ever gone, the sheet and any program that implements those standard algorithms are enough.
+
 ## v2.0.43 - 2026-12-01
 
 - Fixed: Exit (File menu, tray menu) did nothing while a call was running, because Voice's "leave this page?" prompt silently cancelled closing the window. Exit now always closes the app. If a call is on, the app first ends it the normal way so the recording is saved (the audio is flushed and the MP3 is mixed, waiting at most 20 seconds), then quits. Choosing Exit a second time while it waits quits at once.
