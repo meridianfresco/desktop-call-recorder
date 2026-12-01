@@ -2,6 +2,11 @@
 
 ---
 
+## v2.0.45 - 2026-12-01
+
+- Fixed: a recording could keep running after its call had ended and capture whatever the computer played (a video, for example). It happened when the app missed the page's single "call ended" report, for example when Voice reloaded during the call. The app now checks itself in three ways: the page reports what it believes the call state is with every heartbeat, so two reports of "no call" in a row end a call the app still holds; a page that has just started ends any call left over from the page before it; and a page that sends nothing for two and a half minutes during a call counts as gone. The call is then saved and its recording finished the normal way.
+- Changed: while a call is on, the page keeps its timers at full speed even when its window is hidden, so the end of a call is noticed at once, and they return to normal afterwards.
+
 ## v2.0.44 - 2026-12-01
 
 - Added: the printed recovery sheet has a second page that explains how to read a backup without the app: the algorithms used, how the keys come from the recovery string, how each stored object is laid out, and how to decrypt it step by step. If the app is ever gone, the sheet and any program that implements those standard algorithms are enough.
