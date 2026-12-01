@@ -2,6 +2,10 @@
 
 ---
 
+## v2.0.46 - 2026-12-01
+
+- Fixed: a recording could keep running after its call was over, capturing whatever the computer played, when the page went on showing a call screen after the hang-up. The app now also follows the call's real media connection. Once the connection of a call has been seen, a call whose connection has been gone for about 30 seconds is ended and its recording stopped, whatever the screen still shows. A short network drop that comes back in time does not end the call.
+
 ## v2.0.45 - 2026-12-01
 
 - Fixed: a recording could keep running after its call had ended and capture whatever the computer played (a video, for example). It happened when the app missed the page's single "call ended" report, for example when Voice reloaded during the call. The app now checks itself in three ways: the page reports what it believes the call state is with every heartbeat, so two reports of "no call" in a row end a call the app still holds; a page that has just started ends any call left over from the page before it; and a page that sends nothing for two and a half minutes during a call counts as gone. The call is then saved and its recording finished the normal way.
