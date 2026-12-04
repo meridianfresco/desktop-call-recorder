@@ -2,6 +2,21 @@
 
 ---
 
+## v2.0.49 - 2026-12-04
+
+- Fixed: on speakers the microphone also hears the other side, and their words were written a second time as yours, which counted their talk for both of you. Those repeats are now left out of the transcript. A word is only left out when the microphone is no louder there than what leaks from the speakers and the other side said the same word at that moment, so with a headset nothing changes. Recordings are not altered. When both people talk at once, a few stray words can remain.
+
+## v2.0.48 - 2026-12-04
+
+- Fixed: a knock or rustle could appear in a transcript as "Ah." or "Uh.". A line made only of such sounds is now left out when there is no voice under it. A spoken "uh" stays, and so does every other word.
+
+## v2.0.47 - 2026-12-04
+
+- Changed: transcript lines now carry times that cover just the talking. Each line starts and ends where the speech does, a pause of about a second or more starts a new line, and silence between turns is no longer counted as talk. Anything that works out talk time from the transcript now gets usable numbers. Calls transcribed before this keep their old times until they are transcribed again.
+- Changed: the cloud copy of a call is sent again whenever its transcript is saved, including while the first upload is still running. A transcript that finished after the upload could be left out of the cloud copy.
+- Added: the call record notes how long after the start of the call its recording began, since transcript times count from the start of the recording.
+- Removed: the Word-Level Refinement Pass setting. Word timing is now part of the one transcription pass.
+
 ## v2.0.46 - 2026-12-01
 
 - Fixed: a recording could keep running after its call was over, capturing whatever the computer played, when the page went on showing a call screen after the hang-up. The app now also follows the call's real media connection. Once the connection of a call has been seen, a call whose connection has been gone for about 30 seconds is ended and its recording stopped, whatever the screen still shows. A short network drop that comes back in time does not end the call.
