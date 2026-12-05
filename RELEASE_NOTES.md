@@ -2,6 +2,24 @@
 
 ---
 
+## v2.2.0 - 2026-12-05
+
+- New: every call is now kept in the call list and, with cloud backup on, backed up when it ends: calls that were not answered, missed or declined calls, short calls and calls with recording switched off too. The list says No answer, Missed or Declined. A backup of a call without a recording needs encrypted cloud backup.
+- New: each call record now also holds details about the call: whether it was answered, a guess at whether a person, a voicemail or an automated menu answered (it can be wrong), how long it rang and was connected, the local time, talk time and word counts, word timings, and mute, hold and connection drops when they can be seen on the Voice page.
+- New: notes. After a call you spoke on, a small "Add a note?" box appears in the corner without taking over your typing; Save or Skip. Notes can also be added, changed and deleted later with the note button in the call list, and are backed up with the call.
+- Fixed: a change made after a call was first backed up (a transcript, a summary) could fail to reach the cloud and was never tried again. Changes still waiting are now remembered, also after a restart, and retried until they arrive. If the cloud storage keys are rejected you are told once, and the app waits longer between its own tries.
+- Changed: if deleting a cloud copy only partly works, nothing of that call is uploaded again by itself. Delete it again, or press its sync button (or Sync All) to back it up again.
+- Changed: the "Add a note?" box never opens while you are on a call; it waits until the call ends.
+- Fixed: if the audio of a recording could not be put together, the call record is still backed up, and the audio is tried again at the next start.
+
+---
+
+## v2.1.0 - 2026-12-04
+
+- New: with encrypted cloud backup on, each side of a call is now backed up on its own as well as the two-sided recording, so the call can be played as Both, Caller or You. The two extra files are encrypted like the rest, have random names in the bucket, and are removed when you delete the call from the cloud. Calls already backed up get them the next time you press Sync All, as long as their separate recordings are still on this computer. Backups take about three times as much space for audio.
+
+---
+
 ## v2.0.49 - 2026-12-04
 
 - Fixed: on speakers the microphone also hears the other side, and their words were written a second time as yours, which counted their talk for both of you. Those repeats are now left out of the transcript. A word is only left out when the microphone is no louder there than what leaks from the speakers and the other side said the same word at that moment, so with a headset nothing changes. Recordings are not altered. When both people talk at once, a few stray words can remain.
