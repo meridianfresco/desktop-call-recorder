@@ -2,6 +2,12 @@
 
 ---
 
+## v2.3.1 - 2026-12-05
+
+- Changed: the "Note and tags" box now appears after every answered call, also when you did not speak, so a voicemail or an automated menu you hang up on can be tagged right away. This also covers answered calls that were not recorded. Calls nobody answered still show no box.
+
+---
+
 ## v2.3.0 - 2026-12-05
 
 - New: tags. The box after a call is now "Note and tags": tap who answered (person, voicemail or automated menu), how it went and what you learned about them, as many as fit, and add tags of your own. It is taller for this, and Save works with tags alone.
