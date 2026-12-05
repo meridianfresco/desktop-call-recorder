@@ -2,6 +2,12 @@
 
 ---
 
+## v2.4.0 - 2026-12-05
+
+- New: when you tag a call "Call back" or "Meeting set", a date and a time for it appear under the tag. Both are optional (a time needs a date). They show with the tag in the call list and are backed up with the call. The app does not send reminders.
+
+---
+
 ## v2.3.1 - 2026-12-05
 
 - Changed: the "Note and tags" box now appears after every answered call, also when you did not speak, so a voicemail or an automated menu you hang up on can be tagged right away. This also covers answered calls that were not recorded. Calls nobody answered still show no box.
