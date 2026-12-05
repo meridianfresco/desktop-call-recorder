@@ -2,6 +2,19 @@
 
 ---
 
+## v2.3.0 - 2026-12-05
+
+- New: tags. The box after a call is now "Note and tags": tap who answered (person, voicemail or automated menu), how it went and what you learned about them, as many as fit, and add tags of your own. It is taller for this, and Save works with tags alone.
+- New: tags can also be added or changed later with the note button in the call list. They are backed up with the call, marked as set by you.
+- Fixed: when only a voicemail greeting or an automated menu was on the other end, the summary could read as if a person had answered, with needs and objections nobody voiced. A receptionist who takes a message is no longer treated as a voicemail, in the summary or in the call's details. An automated system that talks back can still fool the summary.
+- Fixed: a summary could fail with "malformed data" when the model kept writing after its answer.
+- Changed: if two tries give nothing usable, a call without a summary gets a short one (up to three points). A summary the call already has is never replaced by a shorter one.
+- Changed: "None" is no longer listed as a need, objection or next step, and the summary is told when part of the call is missing from the transcript.
+- Changed: the log no longer holds the summary model's raw answer.
+- Summaries already made stay as they are.
+
+---
+
 ## v2.2.0 - 2026-12-05
 
 - New: every call is now kept in the call list and, with cloud backup on, backed up when it ends: calls that were not answered, missed or declined calls, short calls and calls with recording switched off too. The list says No answer, Missed or Declined. A backup of a call without a recording needs encrypted cloud backup.
