@@ -2,6 +2,13 @@
 
 ---
 
+## v2.5.0 - 2026-12-06
+
+- Added: each call record now says who ended the call. "me" when you pressed hang-up (or decline on a ringing call); "not_me" when the call ended without a press from you: the other side hung up, a menu or voicemail ended it, or the line dropped (these cannot be told apart). Left empty when the app could not watch.
+- Applies to calls from now on.
+
+---
+
 ## v2.4.1 - 2026-12-05
 
 - Fixed: a very short blip could show in a transcript as a line reading "A". An "A" on its own that lasts under 0.2 seconds is now left out.
