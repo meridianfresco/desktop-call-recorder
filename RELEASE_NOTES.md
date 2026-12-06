@@ -2,6 +2,12 @@
 
 ---
 
+## v2.5.1 - 2026-12-06
+
+- Fixed: the soft shadow under the pop-up notifications (the "Call from ..." box) was cut off at the bottom. The pop-up now has room for its whole shadow.
+
+---
+
 ## v2.5.0 - 2026-12-06
 
 - Added: each call record now says who ended the call. "me" when you pressed hang-up (or decline on a ringing call); "not_me" when the call ended without a press from you: the other side hung up, a menu or voicemail ended it, or the line dropped (these cannot be told apart). Left empty when the app could not watch.
