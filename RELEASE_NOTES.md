@@ -2,6 +2,14 @@
 
 ---
 
+## v2.4.1 - 2026-12-05
+
+- Fixed: a very short blip could show in a transcript as a line reading "A". An "A" on its own that lasts under 0.2 seconds is now left out.
+- Fixed: an automated menu offering Spanish could be summarized as the other side asking for Spanish. The offer is no longer given to the summary; the transcript keeps it.
+- Both apply to calls transcribed or summarized from now on.
+
+---
+
 ## v2.4.0 - 2026-12-05
 
 - New: when you tag a call "Call back" or "Meeting set", a date and a time for it appear under the tag. Both are optional (a time needs a date). They show with the tag in the call list and are backed up with the call. The app does not send reminders.
