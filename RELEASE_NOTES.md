@@ -2,6 +2,10 @@
 
 ---
 
+## v2.5.2 - 2026-12-06
+
+- New: a built-in "Personal" tag (group "Kind of call") for calls that are not business. A "Personal" tag you added yourself is the same tag now and shows once.
+
 ## v2.5.1 - 2026-12-06
 
 - Fixed: the soft shadow under the pop-up notifications (the "Call from ..." box) was cut off at the bottom. The pop-up now has room for its whole shadow.
