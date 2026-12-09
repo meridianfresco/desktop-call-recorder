@@ -2,6 +2,16 @@
 
 ---
 
+## v2.5.3 - 2026-12-09
+
+- Fixed: the app could end a call while you were still on it, then show the "Note and tags" box mid-call and stop recording. Google Voice's "leave this page?" question made the app stop watching the call, and about two and a half minutes later it closed the call on its own. The app now stops watching only when the page really goes away.
+- Fixed: a call whose page stays quiet is no longer ended while audio, the call timer or the page itself still answers. A pause of the whole app (the computer sleeping) is not counted as the page being quiet either.
+- Fixed: pressing Reload during a call could leave Voice's call screen hidden (with its hang-up button) for the rest of the call, because Voice cancels the reload. The screen now stays visible.
+- Added: when the app ends a call by itself, the reason is written to `call-ends.log` in the logs folder (time, call id, direction, length, reason; no names, numbers or call text).
+- Applies to calls from now on.
+
+---
+
 ## v2.5.2 - 2026-12-06
 
 - New: a built-in "Personal" tag (group "Kind of call") for calls that are not business. A "Personal" tag you added yourself is the same tag now and shows once.
