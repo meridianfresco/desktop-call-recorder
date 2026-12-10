@@ -2,6 +2,12 @@
 
 ---
 
+## v2.7.0 - 2026-12-10
+
+- New: an "Existing customer" tag, under "About them", for a call with someone who already buys from you.
+
+---
+
 ## v2.6.1 - 2026-12-10
 
 - Fixed: View on a new text message pop-up could open Voicemail or Calls instead of the text, when the message itself had words such as "voicemail", "call" or "missed" in it.
