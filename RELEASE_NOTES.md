@@ -2,6 +2,12 @@
 
 ---
 
+## v2.6.1 - 2026-12-10
+
+- Fixed: View on a new text message pop-up could open Voicemail or Calls instead of the text, when the message itself had words such as "voicemail", "call" or "missed" in it.
+
+---
+
 ## v2.6.0 - 2026-12-10
 
 - Changed: the "Note and tags" box after a call now opens inside the Google Voice window, in the middle over the dimmed dialer, instead of in a window of its own. All the tags fit without scrolling.
