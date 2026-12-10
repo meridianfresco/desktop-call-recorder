@@ -2,6 +2,16 @@
 
 ---
 
+## v2.6.0 - 2026-12-10
+
+- Changed: the "Note and tags" box after a call now opens inside the Google Voice window, in the middle over the dimmed dialer, instead of in a window of its own. All the tags fit without scrolling.
+- Changed: when a new call starts the box gets out of the way, and it comes back after the call with what you had typed.
+- New: Esc skips the box while nothing has been typed or tagged, and Ctrl+S saves it.
+- Clicking a phone number elsewhere, or View on a message pop-up, closes an untouched box so it does not cover what you asked for.
+- If the window is minimised or behind another program, its taskbar button flashes and the box waits in the window. If the window is closed to the tray, the box is there when you open it.
+
+---
+
 ## v2.5.3 - 2026-12-09
 
 - Fixed: the app could end a call while you were still on it, then show the "Note and tags" box mid-call and stop recording. Google Voice's "leave this page?" question made the app stop watching the call, and about two and a half minutes later it closed the call on its own. The app now stops watching only when the page really goes away.
